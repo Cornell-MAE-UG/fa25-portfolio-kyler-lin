@@ -34,7 +34,7 @@ title: Fluid-Mechanical Dissection — Lawn Mower Carburetor
 
 <hr>
 <p align="center"><b>Team &amp; Division of Labor</b></p>
-<p>Kyler Lin, Mehrab Hossain, Monna Li, Jawad Mohamed, and Stephanie Cheng. We disassembled the lawnmower and its together, all contributed to the slides, and all contributed to the overal presentation script. We then split the dissection video by topic:</p>
+<p>Kyler Lin, Mehrab Hossain, Monna Li, Jawad Mohamed, and Stephanie Cheng. We disassembled the lawnmower and its engine together, all contributed to the slides, and all contributed to the overall presentation script. We then split the dissection video by topic:</p>
 <ul>
   <li><b>Kyler</b> — project introduction; streamlines and Bernoulli reasoning at the throat</li>
   <li><b>Mehrab</b> — Venturi geometry and control-volume analysis (quantitative results)</li>
