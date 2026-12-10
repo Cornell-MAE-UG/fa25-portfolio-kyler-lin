@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Torque Wrench Design
+technologies: MATLAB, Fusion, ANSYS, Granta
 ---
 
 <script>
